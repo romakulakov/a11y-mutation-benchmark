@@ -1,0 +1,9 @@
+node_modules/
+mutants/*/
+!mutants/manifest.yaml
+results/raw/
+seeds/*/node_modules/
+__pycache__/
+harness/system-cas.pem
+.DS_Store
+paper/
